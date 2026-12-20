@@ -16,7 +16,7 @@ It connects to The Handy directly over Bluetooth (firmware 4 or newer), with no 
 - **Learns your taste, locally.** Likes, dislikes, slider corrections and session length shape what it plays next. Reset or export your profile any time.
 - **Scenarios.** Ready-made arcs — tease, waves, build to peak, marathon — that you can take over at any moment.
 - **Turn a session into a script.** Record what the improviser played and save it as a `.funscript`.
-- **Private by design.** No telemetry, no cloud processing, no account for free use.
+- **Private by design.** No usage tracking, no cloud processing, no account for the trial or the player.
 
 ## Download
 
@@ -40,24 +40,28 @@ The app then keeps itself up to date: it checks this page for new versions, down
 
 ## Free and Pro
 
-| Free, no account | Pro |
+Everything is open for 7 days from your first device connection, with no account and no card. After that the Funscript player stays free.
+
+| Free | Pro |
 |---|---|
 | Funscript player | Everything in Free |
-| Studio: make and edit scripts | AI improviser: live sliders, scenarios, taste learning, recording |
-| Five manual patterns | Screen Sync |
-| | Five more manual patterns |
+| | AI improviser: live sliders, scenarios, taste learning, recording |
+| | Screen Sync |
+| | Manual mode: ten patterns |
+| | Studio: make and edit scripts |
 
-Pro is a [Patreon](https://www.patreon.com/ControlStroke) membership. It starts with a 7-day free trial, then costs €7.99 a month or €59 a year; cancel any time. If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. Log in with Patreon inside the app to unlock it. Pro needs an internet check about every 48 hours; the free features work offline.
+Pro is a [Patreon](https://www.patreon.com/ControlStroke) membership: €7.99 a month or €59 a year; cancel any time. If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. Log in with Patreon inside the app to unlock it. Pro needs an internet check about every 48 hours; the player works offline.
 
 ## Privacy
 
 Control Stroke is local-first:
 
-- no telemetry; the app contacts GitHub to check for updates;
+- no usage tracking; the app contacts GitHub to check for updates;
+- when the free trial starts, the app sends our server a coded ID of the computer, so that repeated trials can be counted;
 - no cloud upload for scripts;
 - no cloud upload for screen capture;
 - the improviser model and your taste profile stay on your computer;
-- no account required for free local use.
+- no account required for the trial or the player.
 
 Pro sign-in goes through Patreon. The app receives a Control Stroke licence, never your Patreon password or payment details.
 

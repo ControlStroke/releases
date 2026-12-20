@@ -8,8 +8,9 @@ This policy explains what data Control Stroke handles and what data is not colle
 
 ## Summary
 
-- The free desktop app does not require an account.
-- The app does not include telemetry.
+- The trial and the free player do not require an account.
+- The app does not track how you use it.
+- When the 7-day trial starts, the app sends our server a coded ID of your computer. See "Free Trial" below.
 - The app does not upload scripts, videos, screen capture, device data, or logs to Control Stroke servers.
 - Patreon login is optional and is used only to verify Pro access.
 - The installed app contacts GitHub to check for updates.
@@ -25,6 +26,7 @@ Control Stroke may process or store data locally on your computer:
 - saved local script entries;
 - local troubleshooting logs shown inside the app;
 - the taste profile and recorded sessions of the AI improviser;
+- the start date of the free trial;
 - a random install identifier, the Pro license and an encrypted sign-in token, if you log in with Patreon.
 
 This data is intended to stay on your computer unless you choose to share it.
@@ -44,6 +46,16 @@ Control Stroke does not collect device telemetry or send device usage history to
 ## Updates
 
 The installed app checks this repository for a new version shortly after it starts and every 6 hours while it runs, and downloads the installer from GitHub. GitHub receives the usual request data, such as your IP address. Control Stroke adds no account or usage data to these requests.
+
+## Free Trial
+
+The 7-day trial starts when you first connect a device. The app then sends our server, which runs on Cloudflare:
+
+- a code made from the Windows machine identifier with a one-way function. The identifier itself is not sent;
+- a random number of this trial start;
+- the app version.
+
+We use this only to count how many computers start the trial and how often it is started again, which is our legitimate interest in preventing misuse of the trial. It does not change your access. The server hashes the code and the number again and stores them with the number of starts and the dates of the first and last start. The record contains no name, account, IP address or device data and is deleted 12 months after the last start. To object or to have it deleted, message us on [Patreon](https://www.patreon.com/ControlStroke).
 
 ## Patreon Login
 
@@ -68,7 +80,7 @@ Control Stroke may link to or integrate with:
 
 - GitHub, for downloads, app updates, release notes, and public issue reports;
 - Patreon, for Pro access and project updates;
-- Cloudflare, for checking Pro membership;
+- Cloudflare, for checking Pro membership and counting trial starts;
 - Intiface Central and the Buttplug ecosystem, for local compatible device control.
 
 Each third-party service is governed by its own terms and privacy policy.

@@ -38,13 +38,13 @@ No specific device, firmware version, or third-party service availability is gua
 
 ## Free And Pro Access
 
-The free features work without an account.
+All features are open for 7 days from your first device connection, without an account or payment. The trial ends by itself and does not turn into a paid membership. It is meant to be used once per computer. After it, the Funscript player stays free.
 
-Pro is a paid Patreon membership. It starts with a 7-day free trial, then costs €7.99 per month or €59 per year and renews until you cancel it on Patreon. You can cancel at any time.
+Pro is a paid Patreon membership with the AI improviser, Screen Sync, manual mode and Studio. It costs €7.99 per month or €59 per year and renews until you cancel it on Patreon. You can cancel at any time.
 
 If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. This is in addition to your rights under consumer law.
 
-Patreon takes the payments under its own terms. Pro needs an internet check about every 48 hours; without it the app returns to the free features until the next check.
+Patreon takes the payments under its own terms. Pro needs an internet check about every 48 hours; without it the app returns to the free player until the next check.
 
 Do not share license tokens, Patreon OAuth data, or entitlement credentials.
 
