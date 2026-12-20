@@ -1,20 +1,20 @@
 # Terms of Service
 
-Last updated: July 6, 2026
+Last updated: December 20, 2026
 
-These terms apply to Control Stroke, a local-first Windows desktop application for compatible device control through Intiface Central.
+These terms apply to Control Stroke, a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
 
 By downloading, installing, or using Control Stroke, you agree to these terms.
 
 ## Eligibility
 
-Control Stroke is intended for adult users only. Do not use the app if you are not legally permitted to use adult-oriented compatible device-control software in your jurisdiction.
+Control Stroke is for people aged 18 or older only. Do not use the app if you are not legally permitted to use adult-oriented compatible device-control software in your jurisdiction.
 
 ## Local-First Software
 
 Control Stroke is provided as desktop software that runs locally on your computer. You are responsible for:
 
-- installing and configuring Intiface Central;
+- installing and configuring Intiface Central, if you use it;
 - pairing and maintaining compatible devices;
 - using appropriate operating system permissions;
 - keeping your system, device firmware, and dependencies up to date;
@@ -38,15 +38,19 @@ No specific device, firmware version, or third-party service availability is gua
 
 ## Free And Pro Access
 
-The free app is intended to remain usable without account creation.
+The free features work without an account.
 
-Future Pro features may be unlocked through Patreon-backed entitlement checks. Patreon is the payment and membership provider for Pro access. Patreon payments, subscriptions, refunds, and account issues are subject to Patreon's own terms and policies.
+Pro is a paid Patreon membership. It starts with a 7-day free trial, then costs €7.99 per month or €59 per year and renews until you cancel it on Patreon. You can cancel at any time.
+
+If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. This is in addition to your rights under consumer law.
+
+Patreon takes the payments under its own terms. Pro needs an internet check about every 48 hours; without it the app returns to the free features until the next check.
 
 Do not share license tokens, Patreon OAuth data, or entitlement credentials.
 
 ## Updates
 
-Control Stroke may change over time. Features may be added, changed, limited, or removed as the product is developed.
+The installed app downloads new versions automatically and installs them when you restart or close it. Control Stroke may change over time. Features may be added, changed, limited, or removed as the product is developed.
 
 Pre-release builds may contain bugs and should be tested carefully before regular use.
 

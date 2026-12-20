@@ -2,13 +2,13 @@
 
 **An AI improviser for The Handy that runs entirely on your PC.**
 
-![AI Improviser: live motion steered by sliders](assets/ai-improviser.png)
+Control Stroke drives your device live: a small local model improvises motion while you steer it with sliders — speed, intensity, stroke range, improvisation, drift and twitches. It learns what you like from 👍/👎 and from how you adjust it, and that taste profile never leaves your computer.
 
-Control Stroke drives your device live: a small local model improvises motion while you steer it with sliders — tempo, intensity, zone, style, improvisation, drift. It learns what you like from 👍/👎 and from how you adjust it, and that taste profile never leaves your computer.
-
-It is also a local-first controller for compatible devices through Intiface Central: funscript playback, manual patterns and Screen Sync.
+It connects to The Handy directly over Bluetooth (firmware 4 or newer), with no cloud and no connection key. Other linear devices work through Intiface Central. It also plays funscripts, has manual patterns, and Screen Sync follows the motion of any video on your screen.
 
 18+ only. Use only with compatible devices you own and control. Keep device firmware, Intiface Central, and operating system permissions up to date.
+
+![AI Improviser in demo mode](assets/ai-improviser.png)
 
 ## What makes it different
 
@@ -20,59 +20,52 @@ It is also a local-first controller for compatible devices through Intiface Cent
 
 ## Download
 
-The first public release will be published in this repository's [Releases](https://github.com/ControlStroke/releases/releases).
+Get the installer from [Releases](https://github.com/ControlStroke/releases/releases).
 
-Current status: `v0.1.0-rc1` is being prepared.
+The installer is not code-signed yet, so Windows SmartScreen shows a warning on the first run: choose **More info**, then **Run anyway**. Compare the SHA-256 in the release notes with your file first.
+
+The app then keeps itself up to date: it checks this page for new versions, downloads them in the background and installs them when you restart it.
 
 ## Requirements
 
-- Windows 10 or newer.
-- [Intiface Central](https://intiface.com/central/) installed and running.
-- A compatible device exposed through Intiface/Buttplug.
-- Bluetooth pairing and OS permissions configured when required by the device.
+- Windows 10 or 11, 64-bit.
+- The Handy with firmware 4 or newer and a PC with Bluetooth, or
+- another linear device connected through [Intiface Central](https://intiface.com/central/).
 
-## First Connection
+## First connection
 
-1. Install and start Intiface Central.
-2. Connect or pair your compatible device in the operating system if required.
-3. Launch Control Stroke.
-4. The app will try to connect to Intiface at `ws://127.0.0.1:12345`.
-5. If your Intiface WebSocket URL is different, open Settings and update the URL.
-6. Use Scan if the device does not appear automatically.
+**The Handy over Bluetooth:** turn the device on, close other apps that are connected to it, start Control Stroke and choose Bluetooth.
 
-## Core Features
+**Intiface Central:** start its server, then choose Intiface in Control Stroke. The default address is `ws://127.0.0.1:12345`; you can change it in Settings.
 
-- Local Intiface connection.
-- AI improviser with live sliders, scenarios, recording and on-device taste learning.
-- Funscript playback from local files.
-- Optional local video reference for script alignment.
-- Manual control patterns.
-- Screen Sync for motion-derived control.
-- Local logs for troubleshooting.
+## Free and Pro
+
+| Free, no account | Pro |
+|---|---|
+| Funscript player | Everything in Free |
+| Studio: make and edit scripts | AI improviser: live sliders, scenarios, taste learning, recording |
+| Five manual patterns | Screen Sync |
+| | Five more manual patterns |
+
+Pro is a [Patreon](https://www.patreon.com/ControlStroke) membership. It starts with a 7-day free trial, then costs €7.99 a month or €59 a year; cancel any time. If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. Log in with Patreon inside the app to unlock it. Pro needs an internet check about every 48 hours; the free features work offline.
 
 ## Privacy
 
 Control Stroke is local-first:
 
-- no telemetry;
+- no telemetry; the app contacts GitHub to check for updates;
 - no cloud upload for scripts;
 - no cloud upload for screen capture;
 - the improviser model and your taste profile stay on your computer;
 - no account required for free local use.
 
-Future Pro unlocks will use Patreon-backed entitlement checks. The desktop app should receive only Control Stroke license data, not raw Patreon OAuth tokens.
+Pro sign-in goes through Patreon. The app receives a Control Stroke licence, never your Patreon password or payment details.
 
 See the full [Privacy Policy](PRIVACY.md).
 
 ## Terms
 
 See the [Terms of Service](TERMS.md).
-
-## Patreon
-
-Patreon will be the only paid channel for Pro access and project updates. The Patreon page link will be added when the entitlement flow and launch copy are ready.
-
-Free downloads will remain available from GitHub Releases.
 
 ## Troubleshooting
 
@@ -100,7 +93,7 @@ Free downloads will remain available from GitHub Releases.
 
 - Allow screen capture when Windows or the browser runtime asks.
 - Stop other active control modes first.
-- Lower sensitivity if the signal is noisy.
+- Raise Smoothing if the motion is jerky.
 - Stop and restart Screen Sync after changing the captured window or display.
 
 ## Feedback
@@ -110,7 +103,7 @@ Use [GitHub Issues](https://github.com/ControlStroke/releases/issues) for bug re
 When reporting a problem, include:
 
 - Windows version;
-- Intiface Central version;
+- Intiface Central version, if you use it;
 - Control Stroke release version;
 - connection mode and device model;
 - relevant log lines from the app.

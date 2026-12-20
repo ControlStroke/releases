@@ -1,8 +1,8 @@
 # Privacy Policy
 
-Last updated: July 6, 2026
+Last updated: December 20, 2026
 
-Control Stroke is a local-first Windows desktop application for compatible device control through Intiface Central.
+Control Stroke is a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
 
 This policy explains what data Control Stroke handles and what data is not collected by the app.
 
@@ -11,7 +11,8 @@ This policy explains what data Control Stroke handles and what data is not colle
 - The free desktop app does not require an account.
 - The app does not include telemetry.
 - The app does not upload scripts, videos, screen capture, device data, or logs to Control Stroke servers.
-- Patreon login, when enabled, is used only to verify Pro access and owner entitlement.
+- Patreon login is optional and is used only to verify Pro access.
+- The installed app contacts GitHub to check for updates.
 
 ## Local Data
 
@@ -23,7 +24,8 @@ Control Stroke may process or store data locally on your computer:
 - optional local video references;
 - saved local script entries;
 - local troubleshooting logs shown inside the app;
-- Control Stroke license state after Patreon-backed unlock is implemented.
+- the taste profile and recorded sessions of the AI improviser;
+- a random install identifier, the Pro license and an encrypted sign-in token, if you log in with Patreon.
 
 This data is intended to stay on your computer unless you choose to share it.
 
@@ -35,20 +37,24 @@ Your operating system or runtime may ask for screen capture permission. You cont
 
 ## Device Control
 
-Control Stroke communicates with Intiface Central over a local WebSocket connection. Compatible devices are managed through Intiface/Buttplug.
+Control Stroke talks to The Handy directly over Bluetooth, or to Intiface Central over a WebSocket connection whose address you set (by default, on the same computer).
 
 Control Stroke does not collect device telemetry or send device usage history to Control Stroke servers.
 
+## Updates
+
+The installed app checks this repository for a new version shortly after it starts and every 6 hours while it runs, and downloads the installer from GitHub. GitHub receives the usual request data, such as your IP address. Control Stroke adds no account or usage data to these requests.
+
 ## Patreon Login
 
-Future Pro access may use Patreon as the payment and entitlement provider.
+Pro access uses Patreon as the payment and membership provider. If you log in:
 
-When Patreon login is enabled:
-
-- Patreon handles account login and payment information;
-- Control Stroke's backend may receive Patreon account and membership identifiers needed to verify Pro access;
-- the desktop app should receive only Control Stroke license data, not raw Patreon OAuth tokens;
-- Patreon data is used for entitlement verification, restore access, and abuse prevention.
+- Patreon handles your account login and payment. Control Stroke does not receive your password or card details;
+- our server, which runs on Cloudflare, stores your Patreon user and member identifiers, tier, membership and trial status, billing period and the dates of checks;
+- it also stores hashed session tokens and a hashed install identifier. A session expires after 90 days without use;
+- records of Patreon membership notifications are deleted after 30 days, and rate-limit records after 2 days;
+- the membership record is kept so that you can restore access. To have it deleted, message us on [Patreon](https://www.patreon.com/ControlStroke);
+- the desktop app receives a Control Stroke license, not Patreon access tokens.
 
 Do not send Patreon secrets, access tokens, payment details, or private account data through GitHub Issues.
 
@@ -60,9 +66,9 @@ If you report a bug publicly on GitHub, the information you post is public. Do n
 
 Control Stroke may link to or integrate with:
 
-- GitHub, for downloads, release notes, and public issue reports;
-- Patreon, for future Pro access and project updates;
-- Cloudflare Workers, for future Patreon entitlement verification;
+- GitHub, for downloads, app updates, release notes, and public issue reports;
+- Patreon, for Pro access and project updates;
+- Cloudflare, for checking Pro membership;
 - Intiface Central and the Buttplug ecosystem, for local compatible device control.
 
 Each third-party service is governed by its own terms and privacy policy.
@@ -77,6 +83,6 @@ This policy may be updated as the product, entitlement backend, or release proce
 
 ## Contact
 
-Use GitHub Issues for non-sensitive product questions and bug reports:
+For private requests, message us on [Patreon](https://www.patreon.com/ControlStroke). Use GitHub Issues for non-sensitive product questions and bug reports:
 
 https://github.com/ControlStroke/releases/issues
