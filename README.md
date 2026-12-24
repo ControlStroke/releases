@@ -10,6 +10,8 @@ It connects to The Handy directly over Bluetooth (firmware 4 or newer), with no 
 
 ![AI Improviser in demo mode](assets/ai-improviser.png)
 
+Control Stroke is an independent project. It is not affiliated with or endorsed by the maker of The Handy or by Intiface.
+
 ## What makes it different
 
 - **Live AI improviser.** No script needed: the model generates endless, non-repeating motion and reacts to slider changes within about a second.
@@ -50,7 +52,7 @@ Everything is open for 7 days from your first device connection, with no account
 | | Manual mode: ten patterns |
 | | Studio: make and edit scripts |
 
-Pro is a [Patreon](https://www.patreon.com/ControlStroke) membership: €7.99 a month or €59 a year; cancel any time. If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. Log in with Patreon inside the app to unlock it. Pro needs an internet check about every 48 hours; the player works offline.
+Pro is a [Patreon](https://www.patreon.com/ControlStroke) membership: €7.99 a month; cancel any time. If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. Log in with Patreon inside the app to unlock it. Pro needs an internet check about every 48 hours; the player works offline.
 
 ## Privacy
 

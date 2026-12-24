@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: December 20, 2026
+Last updated: December 24, 2026
 
 These terms apply to Control Stroke, a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
 
@@ -40,7 +40,7 @@ No specific device, firmware version, or third-party service availability is gua
 
 All features are open for 7 days from your first device connection, without an account or payment. The trial ends by itself and does not turn into a paid membership. It is meant to be used once per computer. After it, the Funscript player stays free.
 
-Pro is a paid Patreon membership with the AI improviser, Screen Sync, manual mode and Studio. It costs €7.99 per month or €59 per year and renews until you cancel it on Patreon. You can cancel at any time.
+Pro is a paid Patreon membership with the AI improviser, Screen Sync, manual mode and Studio. It costs €7.99 per month and renews until you cancel it on Patreon. You can cancel at any time.
 
 If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. This is in addition to your rights under consumer law.
 
