@@ -55,7 +55,7 @@ The 7-day trial starts when you first connect a device. The app then sends our s
 - a random number of this trial start;
 - the app version.
 
-We use this only to count how many computers start the trial and how often it is started again, which is our legitimate interest in preventing misuse of the trial. It does not change your access. The server hashes the code and the number again and stores them with the number of starts and the dates of the first and last start. The record contains no name, account, IP address or device data and is deleted 12 months after the last start. To object or to have it deleted, message us on [Patreon](https://www.patreon.com/ControlStroke).
+We use this only to count how many computers start the trial and how often it is started again, which is our legitimate interest in preventing misuse of the trial. It does not change your access. The server hashes the code and the number again and stores them with the number of starts and the dates of the first and last start. The record contains no name, account, IP address or device data and is deleted 12 months after the last start. To limit abuse, the server also keeps a hash of your IP address, separately from this record, for up to 2 days. To object or to have it deleted, message us on [Patreon](https://www.patreon.com/ControlStroke).
 
 ## Patreon Login
 

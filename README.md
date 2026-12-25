@@ -4,7 +4,7 @@
 
 Control Stroke drives your device live: a small local model improvises motion while you steer it with sliders — speed, intensity, stroke range, improvisation, drift and twitches. It learns what you like from 👍/👎 and from how you adjust it, and that taste profile never leaves your computer.
 
-It connects to The Handy directly over Bluetooth (firmware 4 or newer), with no cloud and no connection key. Other linear devices work through Intiface Central. It also plays funscripts, has manual patterns, and Screen Sync follows the motion of any video on your screen.
+It connects to The Handy directly over Bluetooth (firmware 4 or newer), with no cloud and no connection key. Other linear devices work through Intiface Central. It also plays funscripts, has manual patterns, and Screen Sync follows the motion of a video on your screen.
 
 18+ only. Use only with compatible devices you own and control. Keep device firmware, Intiface Central, and operating system permissions up to date.
 
@@ -14,7 +14,7 @@ Control Stroke is an independent project. It is not affiliated with or endorsed 
 
 ## What makes it different
 
-- **Live AI improviser.** No script needed: the model generates endless, non-repeating motion and reacts to slider changes within about a second.
+- **Live AI improviser.** No script needed: the model generates motion on the fly for as long as you like and follows your slider changes.
 - **Learns your taste, locally.** Likes, dislikes, slider corrections and session length shape what it plays next. Reset or export your profile any time.
 - **Scenarios.** Ready-made arcs — tease, waves, build to peak, marathon — that you can take over at any moment.
 - **Turn a session into a script.** Record what the improviser played and save it as a `.funscript`.
@@ -32,7 +32,7 @@ The app then keeps itself up to date: it checks this page for new versions, down
 
 - Windows 10 or 11, 64-bit.
 - The Handy with firmware 4 or newer and a PC with Bluetooth, or
-- another linear device connected through [Intiface Central](https://intiface.com/central/).
+- another linear device connected through [Intiface Central](https://intiface.com/).
 
 ## First connection
 
