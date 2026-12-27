@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: December 20, 2026
+Last updated: December 27, 2026
 
 Control Stroke is a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
 
@@ -11,7 +11,7 @@ This policy explains what data Control Stroke handles and what data is not colle
 - The trial and the free player do not require an account.
 - The app does not track how you use it.
 - When the 7-day trial starts, the app sends our server a coded ID of your computer. See "Free Trial" below.
-- The app does not upload scripts, videos, screen capture, device data, or logs to Control Stroke servers.
+- The app does not upload scripts, videos, captured picture or sound, device data, or logs to Control Stroke servers.
 - Patreon login is optional and is used only to verify Pro access.
 - The installed app contacts GitHub to check for updates.
 
@@ -33,7 +33,7 @@ This data is intended to stay on your computer unless you choose to share it.
 
 ## Screen Capture
 
-Screen Sync processes screen information locally to derive motion signals. Control Stroke does not upload screen capture data to Control Stroke servers.
+Screen Sync processes the picture of the window or screen you choose, and the sound your computer plays, locally to derive motion signals. Control Stroke does not upload captured picture or sound.
 
 Your operating system or runtime may ask for screen capture permission. You control that permission through your local system settings.
 

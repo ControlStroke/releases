@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated: December 24, 2026
+Last updated: December 27, 2026
 
 These terms apply to Control Stroke, a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
 
@@ -71,6 +71,10 @@ Public reports must stay non-explicit and software-focused. Do not include priva
 ## Third-Party Services
 
 Control Stroke may link to or integrate with GitHub, Patreon, Cloudflare Workers, Intiface Central, and related third-party services. These services are governed by their own terms and policies.
+
+## Trademarks
+
+The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility and services. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
 
 ## Changes
 
