@@ -73,7 +73,7 @@ Everything is open for 7 days from your first device connection, with no account
 
 Pro is a [Patreon membership](https://www.patreon.com/ControlStroke) at €7.99 a month. Cancel any time. If it is not for you, message us on Patreon within 14 days of the first charge and we refund that payment.
 
-To unlock Pro, log in with Patreon inside the app. Pro needs an internet check about every 48 hours.
+To unlock Pro, log in with Patreon inside the app. Pro needs a periodic online check.
 
 ## Install and connect
 
