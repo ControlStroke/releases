@@ -73,7 +73,7 @@ Everything is open for 7 days from your first device connection, with no account
 
 Pro is a [Patreon membership](https://www.patreon.com/ControlStroke) at €7.99 a month. Cancel any time. If it is not for you, message us on Patreon within 14 days of the first charge and we refund that payment.
 
-To unlock Pro, log in with Patreon inside the app. Pro needs a periodic online check.
+To unlock Pro, log in with Patreon inside the app. After a confirmed payment, going online about once a month is usually enough to renew Pro; in between it works without internet.
 
 ## Install and connect
 
@@ -99,35 +99,37 @@ Read the [Privacy Policy](PRIVACY.md) and [Terms of Service](TERMS.md).
 ## Troubleshooting
 
 <details>
-<summary><b>The app cannot connect to Intiface</b></summary>
+<summary><b>The Handy does not connect over Bluetooth</b></summary>
 
-- Start Intiface Central first and check that its WebSocket server is on.
-- Check that the address in Control Stroke matches the one in Intiface, usually `ws://127.0.0.1:12345`. You can change it in Settings.
-- Restart Intiface Central and connect again.
-</details>
-
-<details>
-<summary><b>The device does not appear</b></summary>
-
-- Check the battery, the firmware version and that Bluetooth is on in Windows. The Handy must be in Bluetooth mode.
-- Close other apps that are connected to the device.
-- If you use Intiface Central, check that it can see the device, then press **Search again** in Control Stroke.
+- Turn it on, switch it to Bluetooth mode and check that the firmware is version 4 or newer.
+- Check that Bluetooth is on in Windows and the device is nearby.
+- Close Intiface Central and any other app or phone that is connected to it, then press **Connect** again.
 </details>
 
 <details>
 <summary><b>A script does not play</b></summary>
 
+- Check that the device is connected.
 - Check that the file is a valid `.funscript` or compatible JSON file.
-- Stop other active modes before you start playback.
 </details>
 
 <details>
 <summary><b>Screen Sync does not start or feels jerky</b></summary>
 
 - Choose the window or screen in the app's list. If it is missing, refresh the list.
-- Stop other active modes first.
-- Raise Smoothing if the motion is jerky.
-- After you change the captured window or screen, stop Screen Sync and start it again.
+- Keep the captured window open and not minimized: without a picture, the motion pauses.
+- Raise **Smoothing** if the motion is jerky.
+</details>
+
+<details>
+<summary><b>Another device, or The Handy with older firmware</b></summary>
+
+These connect through [Intiface Central](https://intiface.com/), a separate free program. The Handy with firmware 4 or newer does not need it.
+
+- In Control Stroke, choose Intiface in Settings, or **Connect through Intiface Central instead** on the connection screen.
+- Open Intiface Central and press **Start Server**.
+- Check that the address in Control Stroke's Settings matches the one in Intiface, usually `ws://127.0.0.1:12345`.
+- If Intiface sees the device but Control Stroke does not, press **Search again**.
 </details>
 
 ## Feedback

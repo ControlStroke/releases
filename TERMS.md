@@ -44,7 +44,7 @@ Pro is a paid Patreon membership with the AI improviser, Screen Sync, manual mod
 
 If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. This is in addition to your rights under consumer law.
 
-Patreon takes the payments under its own terms. Pro needs an internet check about every 48 hours; without it the app returns to the free player until the next check.
+Patreon takes the payments under its own terms. After a confirmed payment, Pro usually works without internet until the end of the paid month, and for no more than 35 days after the last check. If Patreon has not confirmed the payment, Pro needs an internet check about every 48 hours. When that time runs out, the app returns to the free player until the next check.
 
 Do not share license tokens, Patreon OAuth data, or entitlement credentials.
 
