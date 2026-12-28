@@ -1,10 +1,10 @@
 # Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 Control Stroke is a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
 
-This policy explains what data Control Stroke handles and what data is not collected by the app.
+This policy explains what data Control Stroke handles and what data is not collected by the app. It also covers the feedback form on our website.
 
 ## Summary
 
@@ -70,6 +70,22 @@ Pro access uses Patreon as the payment and membership provider. If you log in:
 
 Do not send Patreon secrets, access tokens, payment details, or private account data through GitHub Issues.
 
+## Website Feedback Form
+
+You can write to us through the [feedback form](https://controlstroke.github.io/feedback.html) without an account. When you send it, our server, which runs on Cloudflare, stores:
+
+- your message and whether it is about a problem, an idea or something else;
+- your email address, if you enter one;
+- the date and time.
+
+We use this to fix problems, improve the app and reply to you if you left an email, which is our legitimate interest in supporting the people who use it. Messages are not public and are deleted after 12 months. To limit abuse, the server also keeps a hash of your IP address, separately from the message, for up to 2 days. To have a message deleted earlier, ask us through the same form or on [Patreon](https://www.patreon.com/ControlStroke).
+
+Please leave out passwords, payment details and explicit content.
+
+## Server Logs
+
+When the app or the feedback form contacts our server, Cloudflare keeps a technical log of the request for up to 7 days. It can include the address requested, the time, your IP address, your approximate location and network provider, and details of your browser or app. It does not include the text of your message. We use these logs to find faults and stop abuse, which is our legitimate interest in keeping the service working.
+
 ## GitHub Issues
 
 If you report a bug publicly on GitHub, the information you post is public. Do not include private files, sensitive screenshots, explicit media, personal data, or secret tokens.
@@ -80,7 +96,7 @@ Control Stroke may link to or integrate with:
 
 - GitHub, for downloads, app updates, release notes, and public issue reports;
 - Patreon, for Pro access and project updates;
-- Cloudflare, for checking Pro membership and counting trial starts;
+- Cloudflare, for checking Pro membership, counting trial starts and receiving website feedback;
 - Intiface Central and the Buttplug ecosystem, for local compatible device control.
 
 Each third-party service is governed by its own terms and privacy policy.
@@ -95,6 +111,6 @@ This policy may be updated as the product, entitlement backend, or release proce
 
 ## Contact
 
-For private requests, message us on [Patreon](https://www.patreon.com/ControlStroke). Use GitHub Issues for non-sensitive product questions and bug reports:
+For private requests, use the [feedback form](https://controlstroke.github.io/feedback.html) or message us on [Patreon](https://www.patreon.com/ControlStroke). Use GitHub Issues for non-sensitive product questions and bug reports:
 
 https://github.com/ControlStroke/releases/issues
