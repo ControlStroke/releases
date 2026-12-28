@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/ControlStroke/releases/releases/latest"><b>Download for Windows</b></a> ·
+  <a href="https://controlstroke.github.io/">Website and demo</a> ·
   <a href="#free-and-pro">Free and Pro</a> ·
   <a href="#install-and-connect">Install and connect</a> ·
   <a href="#troubleshooting">Troubleshooting</a>
@@ -97,6 +98,8 @@ Use Control Stroke only with compatible devices you own and control.
 Read the [Privacy Policy](PRIVACY.md) and [Terms of Service](TERMS.md).
 
 ## Troubleshooting
+
+Step-by-step guides: [The Handy won’t connect to Windows](https://controlstroke.github.io/guides/the-handy-not-connecting-windows.html) and [The Handy over Bluetooth on a PC](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html).
 
 <details>
 <summary><b>The Handy does not connect over Bluetooth</b></summary>
