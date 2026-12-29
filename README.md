@@ -23,7 +23,7 @@
 
 <p align="center"><sub>Demo mode, no device connected. 18+ only.</sub></p>
 
-Control Stroke connects to The Handy directly over Bluetooth (firmware 4 or newer), with no cloud and no connection key. Other linear devices work through [Intiface Central](https://intiface.com/).
+Control Stroke connects to The Handy directly over Bluetooth (firmware 4 or newer), with no cloud and no connection key. There is also a connection through [Intiface Central](https://intiface.com/), meant for other linear devices. We haven't tested it on real hardware yet.
 
 ## AI Improviser
 
@@ -74,11 +74,11 @@ Everything is open for 7 days from your first device connection, with no account
 
 Pro is a [Patreon membership](https://www.patreon.com/ControlStroke) at €7.99 a month. Cancel any time. If it is not for you, message us on Patreon within 14 days of the first charge and we refund that payment.
 
-To unlock Pro, log in with Patreon inside the app. After a confirmed payment, going online about once a month is usually enough to renew Pro; in between it works without internet.
+To unlock Pro, log in with Patreon inside the app. Pro goes online from time to time to check your membership; in between it works without internet.
 
 ## Install and connect
 
-You need Windows 10 or 11 (64-bit), and either The Handy with firmware 4 or newer and a PC with Bluetooth, or another linear device connected through Intiface Central.
+You need Windows 10 or 11 (64-bit), and either The Handy with firmware 4 or newer and a PC with Bluetooth, or another linear device connected through Intiface Central (not tested on real hardware yet).
 
 1. **Download** the installer from the [latest release](https://github.com/ControlStroke/releases/releases/latest).
 2. **Run it.** The installer is not code-signed yet, so Windows SmartScreen shows a warning. Compare the SHA-256 in the release notes with your file, then choose **More info** and **Run anyway**.
@@ -127,7 +127,7 @@ Step-by-step guides: [The Handy won’t connect to Windows](https://controlstrok
 <details>
 <summary><b>Another device, or The Handy with older firmware</b></summary>
 
-These connect through [Intiface Central](https://intiface.com/), a separate free program. The Handy with firmware 4 or newer does not need it.
+These are meant to connect through [Intiface Central](https://intiface.com/), a separate free program. We haven't tested this route on real hardware yet, so treat it as experimental. The Handy with firmware 4 or newer does not need it.
 
 - In Control Stroke, choose Intiface in Settings, or **Connect through Intiface Central instead** on the connection screen.
 - Open Intiface Central and press **Start Server**.
