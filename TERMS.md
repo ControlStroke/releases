@@ -1,8 +1,8 @@
 # Terms of Service
 
-Last updated: December 27, 2026
+Last updated: December 29, 2026
 
-These terms apply to Control Stroke, a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
+These terms apply to Control Stroke, a local-first Windows desktop application that controls The Handy over Bluetooth. It can also connect through Intiface Central, which is meant for other compatible devices. We have not tested that connection on real hardware yet.
 
 By downloading, installing, or using Control Stroke, you agree to these terms.
 
@@ -34,7 +34,7 @@ Do not use Control Stroke:
 
 Control Stroke depends on third-party software and protocols, including Intiface Central and the Buttplug ecosystem. Compatibility can change when operating systems, device firmware, Intiface, or dependencies change.
 
-No specific device, firmware version, or third-party service availability is guaranteed.
+The connection through Intiface Central has not been tested on real hardware yet, so treat it as experimental. No specific device, firmware version, or third-party service availability is guaranteed.
 
 ## Free And Pro Access
 
@@ -44,7 +44,7 @@ Pro is a paid Patreon membership with the AI improviser, Screen Sync, manual mod
 
 If Pro is not for you, message us on Patreon within 14 days of the first charge and we refund that payment. This is in addition to your rights under consumer law.
 
-Patreon takes the payments under its own terms. After a confirmed payment, Pro usually works without internet until the end of the paid month, and for no more than 35 days after the last check. If Patreon has not confirmed the payment, Pro needs an internet check about every 48 hours. When that time runs out, the app returns to the free player until the next check.
+Patreon takes the payments under its own terms. Pro goes online from time to time to check your membership. After a confirmed payment, it usually works without internet until the end of the paid month. If Patreon has not confirmed the payment, or gives no next charge date (this may happen after you cancel), Pro works without internet only for a short time. When you are offline, Settings shows the date until which Pro keeps working. Go online before that date. If the app cannot check your membership in time, it returns to the free player until the next successful check.
 
 Do not share license tokens, Patreon OAuth data, or entitlement credentials.
 

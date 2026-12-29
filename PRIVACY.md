@@ -1,8 +1,8 @@
 # Privacy Policy
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
-Control Stroke is a local-first Windows desktop application that controls The Handy over Bluetooth and other compatible devices through Intiface Central.
+Control Stroke is a local-first Windows desktop application that controls The Handy over Bluetooth. It can also connect through Intiface Central, which is meant for other compatible devices. We have not tested that connection on real hardware yet.
 
 This policy explains what data Control Stroke handles and what data is not collected by the app. It also covers the feedback form on our website.
 
