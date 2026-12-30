@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/ControlStroke/releases/releases/latest"><b>Download for Windows</b></a> ·
+  <a href="#android-beta"><b>Android (beta)</b></a> ·
   <a href="https://controlstroke.github.io/">Website and demo</a> ·
   <a href="#free-and-pro">Free and Pro</a> ·
   <a href="#install-and-connect">Install and connect</a> ·
@@ -60,6 +61,20 @@ Ten motion patterns: Classic, Pulse, Tease, Surge, Wave, Stutter, Edge, Ladder, 
 
 Make a script from a motion shape, an intensity arc and a length, or create a draft from a video file. Edit it, play it, and save it as `.funscript`.
 
+## Android (beta)
+
+The same app for your phone, with the five main modes: AI Improviser, Screen Sync, Funscript player, Manual and Studio. It needs Android 8.0 or newer, and either The Handy with firmware 4 or newer or another linear device through Intiface Central running on the phone (not tested on real hardware yet).
+
+1. Open the [latest release](https://github.com/ControlStroke/releases/releases/latest) on your phone and download the `.apk` file.
+2. Open it. Android asks you to allow installing apps from your browser.
+3. Turn the device on, switch it to Bluetooth mode and press **Connect**.
+
+What is different from Windows:
+
+- Screen Sync captures the whole screen and does not use sound. Apps and incognito tabs that block screen capture show black.
+- The app does not update itself. Download the new file from the releases page.
+- This is a beta: so far it has been tried on one phone and an emulator. Background modes may be limited by your phone's battery settings.
+
 ## Free and Pro
 
 Everything is open for 7 days from your first device connection, with no account and no card. After that the Funscript player stays free.
@@ -92,7 +107,7 @@ Use Control Stroke only with compatible devices you own and control.
 
 - No usage tracking. Your scripts, captured picture and sound, and taste profile stay on your computer.
 - No account for the trial or the player.
-- The app contacts GitHub to check for updates. When the trial starts, it sends our server a coded ID of the computer, a random number and the app version, so that repeated trials can be counted.
+- The Windows app contacts GitHub to check for updates. When the trial starts, it sends our server a coded ID of the computer or phone, a random number and the app version, so that repeated trials can be counted and, on a phone, not started again. The Android app sends it again while it is open.
 - Pro sign-in goes through Patreon and our server, which the app contacts again to renew your licence. We never receive your Patreon password or card details.
 
 Read the [Privacy Policy](PRIVACY.md) and [Terms of Service](TERMS.md).
@@ -143,4 +158,4 @@ Issues are public: please leave out private files, sensitive screenshots and exp
 
 ---
 
-<sub>The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility and services. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.</sub>
+<sub>The Handy is a trademark of Ohdoki AS. Android is a trademark of Google LLC. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility and services. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.</sub>

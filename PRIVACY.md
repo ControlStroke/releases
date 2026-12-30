@@ -1,8 +1,8 @@
 # Privacy Policy
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026
 
-Control Stroke is a local-first Windows desktop application that controls The Handy over Bluetooth. It can also connect through Intiface Central, which is meant for other compatible devices. We have not tested that connection on real hardware yet.
+Control Stroke is a local-first application for Windows and Android that controls The Handy over Bluetooth. It can also connect through Intiface Central, which is meant for other compatible devices. We have not tested that connection on real hardware yet.
 
 This policy explains what data Control Stroke handles and what data is not collected by the app. It also covers the feedback form on our website.
 
@@ -10,14 +10,14 @@ This policy explains what data Control Stroke handles and what data is not colle
 
 - The trial and the free player do not require an account.
 - The app does not track how you use it.
-- When the 7-day trial starts, the app sends our server a coded ID of your computer. See "Free Trial" below.
+- When the 7-day trial starts, the app sends our server a coded ID of your computer or phone. See "Free Trial" below.
 - The app does not upload scripts, videos, captured picture or sound, device data, or logs to Control Stroke servers.
 - Patreon login is optional and is used only to verify Pro access.
-- The installed app contacts GitHub to check for updates.
+- The installed Windows app contacts GitHub to check for updates. The Android app does not.
 
 ## Local Data
 
-Control Stroke may process or store data locally on your computer:
+Control Stroke may process or store data locally on your computer or phone:
 
 - Intiface WebSocket URL and connection settings;
 - local app preferences;
@@ -35,6 +35,8 @@ This data is intended to stay on your computer unless you choose to share it.
 
 Screen Sync processes the picture of the window or screen you choose, and the sound your computer plays, locally to derive motion signals. Control Stroke does not upload captured picture or sound.
 
+On Android, Screen Sync captures the whole screen of the phone and does not capture its sound. A notification is shown while capture is on.
+
 Your operating system or runtime may ask for screen capture permission. You control that permission through your local system settings.
 
 ## Device Control
@@ -45,11 +47,20 @@ Control Stroke does not collect device telemetry or send device usage history to
 
 ## Updates
 
-The installed app checks this repository for a new version shortly after it starts and every 6 hours while it runs, and downloads the installer from GitHub. GitHub receives the usual request data, such as your IP address. Control Stroke adds no account or usage data to these requests.
+The installed Windows app checks this repository for a new version shortly after it starts and every 6 hours while it runs, and downloads the installer from GitHub. GitHub receives the usual request data, such as your IP address. Control Stroke adds no account or usage data to these requests.
 
 ## Free Trial
 
-The 7-day trial starts when you first connect a device. The app then sends our server, which runs on Cloudflare:
+On Android, the 7-day trial starts when you first connect a device. The app then sends our server, which runs on Cloudflare:
+
+- a hash (SHA-256) made from the Android ID of your phone;
+- a random number of this trial start;
+- the app version;
+- how long ago the trial started on the phone.
+
+The app sends the same data again when it is opened and every few minutes while it is open, also after the trial has ended. The server answers with the date of the first trial start on this phone, so reinstalling the app continues the old trial instead of starting a new one. This is our legitimate interest in preventing misuse of the trial. Without an internet connection the trial works for one day until the date is confirmed. The server hashes the code and the number again and stores them with the number of starts and the dates of the first and last start. The record contains no name, account, IP address or other device data and is deleted 12 months after the last start. To limit abuse, the server also keeps a hash of your IP address, separately from this record, for up to 2 days. To object or to have it deleted, message us on [Patreon](https://www.patreon.com/ControlStroke).
+
+On Windows, the 7-day trial starts when you first connect a device. The app then sends our server, which runs on Cloudflare:
 
 - a code made from the Windows machine identifier with a one-way function. The identifier itself is not sent;
 - a random number of this trial start;
@@ -66,7 +77,7 @@ Pro access uses Patreon as the payment and membership provider. If you log in:
 - it also stores hashed session tokens and a hashed install identifier. A session expires after 90 days without use;
 - records of Patreon membership notifications are deleted after 30 days, and rate-limit records after 2 days;
 - the membership record is kept so that you can restore access. To have it deleted, message us on [Patreon](https://www.patreon.com/ControlStroke);
-- the desktop app receives a Control Stroke license, not Patreon access tokens.
+- the app receives a Control Stroke license, not Patreon access tokens.
 
 Do not send Patreon secrets, access tokens, payment details, or private account data through GitHub Issues.
 

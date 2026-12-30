@@ -1,8 +1,8 @@
 # Terms of Service
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026
 
-These terms apply to Control Stroke, a local-first Windows desktop application that controls The Handy over Bluetooth. It can also connect through Intiface Central, which is meant for other compatible devices. We have not tested that connection on real hardware yet.
+These terms apply to Control Stroke, a local-first application for Windows and Android that controls The Handy over Bluetooth. It can also connect through Intiface Central, which is meant for other compatible devices. We have not tested that connection on real hardware yet.
 
 By downloading, installing, or using Control Stroke, you agree to these terms.
 
@@ -12,7 +12,7 @@ Control Stroke is for people aged 18 or older only. Do not use the app if you ar
 
 ## Local-First Software
 
-Control Stroke is provided as desktop software that runs locally on your computer. You are responsible for:
+Control Stroke is provided as software that runs locally on your computer or phone. The Android app is a beta. You are responsible for:
 
 - installing and configuring Intiface Central, if you use it;
 - pairing and maintaining compatible devices;
@@ -38,7 +38,7 @@ The connection through Intiface Central has not been tested on real hardware yet
 
 ## Free And Pro Access
 
-All features are open for 7 days from your first device connection, without an account or payment. The trial ends by itself and does not turn into a paid membership. It is meant to be used once per computer. After it, the Funscript player stays free.
+All features are open for 7 days from your first device connection, without an account or payment. The trial ends by itself and does not turn into a paid membership. It is meant to be used once per computer or phone. After it, the Funscript player stays free.
 
 Pro is a paid Patreon membership with the AI improviser, Screen Sync, manual mode and Studio. It costs €7.99 per month and renews until you cancel it on Patreon. You can cancel at any time.
 
@@ -50,7 +50,7 @@ Do not share license tokens, Patreon OAuth data, or entitlement credentials.
 
 ## Updates
 
-The installed app downloads new versions automatically and installs them when you restart or close it. Control Stroke may change over time. Features may be added, changed, limited, or removed as the product is developed.
+The installed Windows app downloads new versions automatically and installs them when you restart or close it. The Android app does not update itself: you download the new file. Control Stroke may change over time. Features may be added, changed, limited, or removed as the product is developed.
 
 Pre-release builds may contain bugs and should be tested carefully before regular use.
 
@@ -74,7 +74,7 @@ Control Stroke may link to or integrate with GitHub, Patreon, Cloudflare Workers
 
 ## Trademarks
 
-The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility and services. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
+The Handy is a trademark of Ohdoki AS. Android is a trademark of Google LLC. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility and services. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
 
 ## Changes
 
